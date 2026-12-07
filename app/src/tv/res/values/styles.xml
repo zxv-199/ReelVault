@@ -1,0 +1,35 @@
+<resources>
+    <style name="TvTheme" parent="AppTheme.NoActionBar">
+        <item name="android:windowBackground">#141414</item>
+        <item name="android:colorBackground">#141414</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="colorAccent">#E50914</item>
+        <item name="alertDialogTheme">@style/TvAlertDialogTheme</item>
+        <item name="android:alertDialogTheme">@style/TvAlertDialogTheme</item>
+        <item name="browsePaddingStart">@dimen/lb_browse_padding_start</item>
+        <item name="browsePaddingEnd">@dimen/lb_browse_padding_end</item>
+        <item name="browsePaddingTop">@dimen/lb_browse_padding_top</item>
+        <item name="browsePaddingBottom">@dimen/lb_browse_padding_bottom</item>
+        <item name="browseRowsMarginStart">@dimen/lb_browse_rows_margin_start</item>
+        <item name="browseRowsMarginTop">@dimen/lb_browse_rows_margin_top</item>
+        <item name="defaultBrandColor">#2A1416</item>
+        <item name="defaultBrandColorDark">#141414</item>
+        <item name="rowsVerticalGridStyle">@style/Widget.Leanback.Rows.VerticalGridView</item>
+        <item name="rowHorizontalGridStyle">@style/Widget.Leanback.Row.HorizontalGridView</item>
+        <item name="rowHeaderStyle">@style/Widget.Leanback.Row.Header</item>
+        <item name="rowHeaderDescriptionStyle">@style/Widget.Leanback.Row.Header.Description</item>
+        <item name="rowHeaderDockStyle">@style/Widget.Leanback.Row.HeaderDock</item>
+        <item name="browseRowsFadingEdgeLength">@dimen/lb_browse_rows_fading_edge</item>
+    </style>
+
+    <style name="TvAlertDialogTheme" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">#202024</item>
+        <item name="android:colorBackground">#202024</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+        <item name="android:textColorSecondary">#B3FFFFFF</item>
+        <item name="textColorAlertDialogListItem">#FFFFFFFF</item>
+        <item name="colorAccent">#E50914</item>
+    </style>
+</resources>
