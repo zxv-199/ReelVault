@@ -166,7 +166,7 @@ dependencies {
     // MMKV 2.x intentionally drops 32-bit support. Keep phone builds on 2.x;
     // the dedicated TV armeabi-v7a build must use the 1.3.x LTS line.
     if (isCatTvTvBuild) {
-        implementation("com.tencent:mmkv:1.3.14")
+        implementation("com.tencent:mmkv:2.4.3")
     } else {
         implementation(libs.mmkv)
     }
